@@ -1,6 +1,6 @@
 import { useState } from "react";
-import Login from "./Login";
-import Home from "./Home";
+import Login from "./login";
+import Home from "./home";
 
 function App() {
   const [isLogin, setIsLogin] = useState(false);
